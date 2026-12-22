@@ -244,7 +244,7 @@
 	"properties": {
 		"description": "A basic multiplayer platformer.",
 		"version": "1.0.0.0",
-		"author": "Shilo White",
+		"author": "Shilo",
 		"authorEmail": "shilo86@gmail.com",
 		"authorWebsite": "",
 		"appId": "dev.shilogic.cubeymultiplayerplatformer",
