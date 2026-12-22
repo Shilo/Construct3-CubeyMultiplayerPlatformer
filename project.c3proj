@@ -247,7 +247,7 @@
 		"author": "Shilo White",
 		"authorEmail": "shilo86@gmail.com",
 		"authorWebsite": "",
-		"appId": "com.shilocity. CubeyMultiplayerPlatformer",
+		"appId": "dev.shilogic.cubeymultiplayerplatformer",
 		"pixelRounding": false,
 		"useLoaderLayout": false,
 		"fullscreenMode": "scale-inner",

@@ -29,7 +29,7 @@
 							"eventType": "variable",
 							"name": "GAME_NAME",
 							"type": "string",
-							"initialValue": "Shilocity-MultiplayerPlatformerTest",
+							"initialValue": "ShiLogic-MultiplayerPlatformerTest",
 							"comment": "",
 							"isStatic": true,
 							"isConstant": true,
